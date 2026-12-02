@@ -1,0 +1,23 @@
+{
+  "name": "explorer-map",
+  "version": "0.1.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "bootstrap": "bash scripts/bootstrap.sh",
+    "start": "expo start --dev-client",
+    "ios": "expo run:ios",
+    "android": "expo run:android",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "test:core": "tsc -p tsconfig.core.json && tsx --test tests/*.test.ts",
+    "doctor": "npx expo-doctor"
+  },
+  "dependencies": {
+    "expo": "^58.0.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=22.13"
+  }
+}
