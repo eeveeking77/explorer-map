@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "cities": [
+  {
+   "id": "boston",
+   "version": "2026-12-13-69c1e5",
+   "format": 1,
+   "name": {
+    "en": "Boston",
+    "zh": "波士顿"
+   },
+   "box": {
+    "minLat": 42.2,
+    "maxLat": 42.46,
+    "minLng": -71.29,
+    "maxLng": -70.93
+   },
+   "neighborhoods": 138,
+   "file": "boston-2026-12-13-69c1e5.zip",
+   "bytes": 1372668,
+   "md5": "b25da4df8e66b5a8dacbef94a2c1860b"
+  },
+  {
+   "id": "london",
+   "version": "2026-12-13-471901",
+   "format": 1,
+   "name": {
+    "en": "London",
+    "zh": "伦敦"
+   },
+   "box": {
+    "minLat": 51.28,
+    "maxLat": 51.7,
+    "minLng": -0.52,
+    "maxLng": 0.34
+   },
+   "neighborhoods": 1026,
+   "file": "london-2026-12-13-471901.zip",
+   "bytes": 5118422,
+   "md5": "3ff71bc12c71eac984bb0fc66b1a9624"
+  }
+ ]
+}
