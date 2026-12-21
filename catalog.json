@@ -3,7 +3,7 @@
  "cities": [
   {
    "id": "boston",
-   "version": "2026-12-13-69c1e5",
+   "version": "2026-12-21-10d6d9",
    "format": 1,
    "name": {
     "en": "Boston",
@@ -16,13 +16,32 @@
     "maxLng": -70.93
    },
    "neighborhoods": 138,
-   "file": "boston-2026-12-13-69c1e5.zip",
-   "bytes": 1372668,
-   "md5": "b25da4df8e66b5a8dacbef94a2c1860b"
+   "file": "boston-2026-12-21-10d6d9.zip",
+   "bytes": 1380306,
+   "md5": "c3648133bd7ceaa31c4014bf44d72380"
+  },
+  {
+   "id": "chicago",
+   "version": "2026-12-21-055b87",
+   "format": 1,
+   "name": {
+    "en": "Chicago",
+    "zh": "芝加哥"
+   },
+   "box": {
+    "minLat": 41.64,
+    "maxLat": 42.1,
+    "minLng": -87.95,
+    "maxLng": -87.52
+   },
+   "neighborhoods": 178,
+   "file": "chicago-2026-12-21-055b87.zip",
+   "bytes": 1956838,
+   "md5": "99d9fda4d9cd5de140fc208ae1c8ce06"
   },
   {
    "id": "london",
-   "version": "2026-12-13-471901",
+   "version": "2026-12-21-6e469b",
    "format": 1,
    "name": {
     "en": "London",
@@ -35,9 +54,9 @@
     "maxLng": 0.34
    },
    "neighborhoods": 1026,
-   "file": "london-2026-12-13-471901.zip",
-   "bytes": 5118422,
-   "md5": "3ff71bc12c71eac984bb0fc66b1a9624"
+   "file": "london-2026-12-21-6e469b.zip",
+   "bytes": 5119284,
+   "md5": "26afbde0800f3bfbd91450d4155b3fa2"
   }
  ]
 }
