@@ -1,1 +1,100 @@
-{"format":1,"cities":[{"id":"nyc","version":"2026-12-23-2803db","format":1,"name":{"en":"New York City","zh":"纽约市"},"box":{"minLat":40.49613,"maxLat":40.91553,"minLng":-74.25559,"maxLng":-73.70001},"neighborhoods":262,"file":"nyc-2026-12-23-2803db.zip","bytes":2998428,"md5":"9ac1ae8dd110160b50305368fd4ab9b0"},{"id":"bay","version":"2026-12-21-28ba49","format":1,"name":{"en":"San Francisco Bay Area","zh":"旧金山湾区"},"box":{"minLat":37.15,"maxLat":38.08,"minLng":-122.62,"maxLng":-121.7},"neighborhoods":633,"file":"bay-2026-12-21-28ba49.zip","bytes":4105128,"md5":"6773ab68729681840aaa8b589a0e59d6"},{"id":"boston","version":"2026-12-21-10d6d9","format":1,"name":{"en":"Boston","zh":"波士顿"},"box":{"minLat":42.2,"maxLat":42.46,"minLng":-71.29,"maxLng":-70.93},"neighborhoods":138,"file":"boston-2026-12-21-10d6d9.zip","bytes":1380306,"md5":"c3648133bd7ceaa31c4014bf44d72380"},{"id":"chicago","version":"2026-12-21-055b87","format":1,"name":{"en":"Chicago","zh":"芝加哥"},"box":{"minLat":41.64,"maxLat":42.1,"minLng":-87.95,"maxLng":-87.52},"neighborhoods":178,"file":"chicago-2026-12-21-055b87.zip","bytes":1956838,"md5":"99d9fda4d9cd5de140fc208ae1c8ce06"},{"id":"london","version":"2026-12-21-6e469b","format":1,"name":{"en":"London","zh":"伦敦"},"box":{"minLat":51.28,"maxLat":51.7,"minLng":-0.52,"maxLng":0.34},"neighborhoods":1026,"file":"london-2026-12-21-6e469b.zip","bytes":5119284,"md5":"26afbde0800f3bfbd91450d4155b3fa2"}]}
+{
+ "format": 1,
+ "cities": [
+  {
+   "id": "nyc",
+   "version": "2026-12-23-2803db",
+   "format": 1,
+   "name": {
+    "en": "New York City",
+    "zh": "纽约市"
+   },
+   "box": {
+    "minLat": 40.49613,
+    "maxLat": 40.91553,
+    "minLng": -74.25559,
+    "maxLng": -73.70001
+   },
+   "neighborhoods": 262,
+   "file": "nyc-2026-12-23-2803db.zip",
+   "bytes": 2998428,
+   "md5": "9ac1ae8dd110160b50305368fd4ab9b0"
+  },
+  {
+   "id": "bay",
+   "version": "2026-12-23-148e66",
+   "format": 1,
+   "name": {
+    "en": "San Francisco Bay Area",
+    "zh": "旧金山湾区"
+   },
+   "box": {
+    "minLat": 37.15,
+    "maxLat": 38.08,
+    "minLng": -122.62,
+    "maxLng": -121.7
+   },
+   "neighborhoods": 633,
+   "file": "bay-2026-12-23-148e66.zip",
+   "bytes": 4014156,
+   "md5": "c849c1a8a2536a64cd8684881341cc70"
+  },
+  {
+   "id": "boston",
+   "version": "2026-12-23-2ef7f8",
+   "format": 1,
+   "name": {
+    "en": "Boston & Cambridge",
+    "zh": "波士顿和剑桥"
+   },
+   "box": {
+    "minLat": 42.2,
+    "maxLat": 42.46,
+    "minLng": -71.29,
+    "maxLng": -70.93
+   },
+   "neighborhoods": 138,
+   "file": "boston-2026-12-23-2ef7f8.zip",
+   "bytes": 1356764,
+   "md5": "5f96fc6acd9b3269adb3ac1c67cca4e7"
+  },
+  {
+   "id": "chicago",
+   "version": "2026-12-23-a61c78",
+   "format": 1,
+   "name": {
+    "en": "Chicago",
+    "zh": "芝加哥"
+   },
+   "box": {
+    "minLat": 41.64,
+    "maxLat": 42.1,
+    "minLng": -87.95,
+    "maxLng": -87.52
+   },
+   "neighborhoods": 178,
+   "file": "chicago-2026-12-23-a61c78.zip",
+   "bytes": 1858866,
+   "md5": "f6a692da5c9d67c7502c3e6278084382"
+  },
+  {
+   "id": "london",
+   "version": "2026-12-23-c47547",
+   "format": 1,
+   "name": {
+    "en": "Greater London",
+    "zh": "大伦敦"
+   },
+   "box": {
+    "minLat": 51.28,
+    "maxLat": 51.7,
+    "minLng": -0.52,
+    "maxLng": 0.34
+   },
+   "neighborhoods": 1026,
+   "file": "london-2026-12-23-c47547.zip",
+   "bytes": 4928561,
+   "md5": "e1b910bbeba6682324f8ef4c840664c6"
+  }
+ ]
+}
