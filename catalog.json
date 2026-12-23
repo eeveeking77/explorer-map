@@ -22,7 +22,7 @@
   },
   {
    "id": "bay",
-   "version": "2026-12-23-148e66",
+   "version": "2026-12-23-1d00b5",
    "format": 1,
    "name": {
     "en": "San Francisco Bay Area",
@@ -35,9 +35,9 @@
     "maxLng": -121.7
    },
    "neighborhoods": 633,
-   "file": "bay-2026-12-23-148e66.zip",
-   "bytes": 4014156,
-   "md5": "c849c1a8a2536a64cd8684881341cc70"
+   "file": "bay-2026-12-23-1d00b5.zip",
+   "bytes": 4014187,
+   "md5": "ab4b857c7693cae4947754d2565b0ddc"
   },
   {
    "id": "boston",
@@ -60,7 +60,7 @@
   },
   {
    "id": "chicago",
-   "version": "2026-12-23-a61c78",
+   "version": "2026-12-23-e81a17",
    "format": 1,
    "name": {
     "en": "Chicago",
@@ -73,13 +73,13 @@
     "maxLng": -87.52
    },
    "neighborhoods": 178,
-   "file": "chicago-2026-12-23-a61c78.zip",
-   "bytes": 1858866,
-   "md5": "f6a692da5c9d67c7502c3e6278084382"
+   "file": "chicago-2026-12-23-e81a17.zip",
+   "bytes": 1858513,
+   "md5": "5f248c62f8285e1e0af02b3dc4b744d2"
   },
   {
    "id": "london",
-   "version": "2026-12-23-c47547",
+   "version": "2026-12-23-53705a",
    "format": 1,
    "name": {
     "en": "Greater London",
@@ -92,9 +92,9 @@
     "maxLng": 0.34
    },
    "neighborhoods": 1026,
-   "file": "london-2026-12-23-c47547.zip",
-   "bytes": 4928561,
-   "md5": "e1b910bbeba6682324f8ef4c840664c6"
+   "file": "london-2026-12-23-53705a.zip",
+   "bytes": 4928780,
+   "md5": "9a44ade9c0969bb409493eb1c1cb9fbb"
   }
  ]
 }
