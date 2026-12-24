@@ -95,6 +95,44 @@
    "file": "london-2026-12-23-53705a.zip",
    "bytes": 4928780,
    "md5": "9a44ade9c0969bb409493eb1c1cb9fbb"
+  },
+  {
+   "id": "dc",
+   "version": "2026-12-24-e2d953",
+   "format": 1,
+   "name": {
+    "en": "Washington, DC",
+    "zh": "华盛顿特区"
+   },
+   "box": {
+    "minLat": 38.785,
+    "maxLat": 39.035,
+    "minLng": -77.175,
+    "maxLng": -76.905
+   },
+   "neighborhoods": 321,
+   "file": "dc-2026-12-24-e2d953.zip",
+   "bytes": 1201705,
+   "md5": "8630e34875e3223f0cb618e5258ac063"
+  },
+  {
+   "id": "philadelphia",
+   "version": "2026-12-24-445556",
+   "format": 1,
+   "name": {
+    "en": "Philadelphia",
+    "zh": "费城"
+   },
+   "box": {
+    "minLat": 39.865,
+    "maxLat": 40.14,
+    "minLng": -75.305,
+    "maxLng": -74.95
+   },
+   "neighborhoods": 169,
+   "file": "philadelphia-2026-12-24-445556.zip",
+   "bytes": 955666,
+   "md5": "cd9c19f3b8d02b1c86a242c5dd866808"
   }
  ]
 }
