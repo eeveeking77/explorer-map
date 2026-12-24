@@ -3,7 +3,7 @@
  "cities": [
   {
    "id": "nyc",
-   "version": "2026-12-23-2803db",
+   "version": "2026-12-24-df7bb5",
    "format": 1,
    "name": {
     "en": "New York City",
@@ -16,9 +16,9 @@
     "maxLng": -73.70001
    },
    "neighborhoods": 262,
-   "file": "nyc-2026-12-23-2803db.zip",
-   "bytes": 2998428,
-   "md5": "9ac1ae8dd110160b50305368fd4ab9b0"
+   "file": "nyc-2026-12-24-df7bb5.zip",
+   "bytes": 3003529,
+   "md5": "841a71c9a7fd0de8ae2151e73ad51541"
   },
   {
    "id": "bay",
